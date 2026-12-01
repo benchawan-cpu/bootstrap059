@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,intial-scale=1">
+  <title>หน้าแรก | เที่ยวบ้านเรา</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p class="site-name">เที่ยวบ้านเรา</p>
+    <nav aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="places.html">ที่เที่ยว</a></li>
+        <li><a href="food.html">อาหาร</a></li>
+        <li><a href="plan.html">วางแผนเที่ยว</a></li>
+        <li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+        <li><a href="login.html">เข้าสู่ระบบ</a></li>
+      </ul>
+<form class="d-flex search-box" role="search" id="districtSearch">
+    <input class="form-control me-2"
+           type="search"
+           id="districtInput"
+           list="districtList"
+           placeholder="ค้นหาอำเภอ..."
+           aria-label="ค้นหาอำเภอ">
+
+    <datalist id="districtList">
+        <option value="หัวหิน">
+        <option value="ปราณบุรี">
+        <option value="สามร้อยยอด">
+        <option value="กุยบุรี">
+        <option value="เมือง">
+        <option value="ทับสะแก">
+        <option value="บางสะพาน">
+        <option value="บางสะพานน้อย">
+    </datalist>
+
+    <button class="btn btn-outline-light" type="submit">
+        ค้นหา
+    </button>
+</form>
+    </nav>
+  </header>
+
+<main>
+    <section class="login-box">
+        <h1>เข้าสู่ระบบ</h1>
+        <p class="login-subtitle">
+            ยินดีต้อนรับสู่เว็บไซต์เที่ยวบ้านเรา
+        </p>
+
+        <form id="loginForm">
+
+            <label for="username">ชื่อผู้ใช้</label>
+            <input type="text" id="username"
+                   placeholder="กรอกชื่อผู้ใช้" required>
+
+            <label for="password">รหัสผ่าน</label>
+            <div class="password-box">
+                <input type="password" id="password"
+                       placeholder="กรอกรหัสผ่าน" required>
+
+                <button type="button" id="togglePassword"
+                        onclick="showPassword()">แสดง</button>
+            </div>
+
+            <label for="role">ประเภทผู้ใช้งาน</label>
+            <select id="role">
+                <option value="user">สมาชิก (User)</option>
+                <option value="admin">ผู้ดูแลระบบ (Admin)</option>
+            </select>
+
+            <p id="loginMessage"></p>
+
+            <button type="submit" class="login-button">
+                เข้าสู่ระบบ
+            </button>
+
+        </form>
+
+        <div class="demo-account">
+            <strong>บัญชีทดลองสำหรับฝึกปฏิบัติ</strong>
+            <p>Admin: <b>admin / admin123</b></p>
+            <p>User: <b>user / user123</b></p>
+            <p>เลือกประเภทผู้ใช้ให้ตรงกับบัญชีที่ใช้เข้าสู่ระบบ</p>
+        </div>
+
+        <a href="index.html" class="back-home">
+            กลับหน้าแรก
+        </a>
+    </section>
+</main>
+  <footer>
+    <p>นางสาว เบญจวรรณ ใจเด็ด รหัสประจำตัว 672191000059 | ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+  </footer>
+
+<script>
+    // แสดงและซ่อนรหัสผ่าน
+    function showPassword() {
+        const password = document.getElementById("password");
+        const button = document.getElementById("togglePassword");
+
+        if (password.type === "password") {
+            password.type = "text";
+            button.textContent = "ซ่อน";
+        } else {
+            password.type = "password";
+            button.textContent = "แสดง";
+        }
+    }
+
+    // ตรวจสอบการเข้าสู่ระบบ
+    document.getElementById("loginForm")
+        .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const username = document.getElementById("username").value;
+        const password = document.getElementById("password").value;
+        const role = document.getElementById("role").value;
+        const message = document.getElementById("loginMessage");
+
+        if (
+            (username === "admin" &&
+             password === "admin123" &&
+             role === "admin") ||
+
+            (username === "user" &&
+             password === "user123" &&
+             role === "user")
+        ) {
+            message.style.color = "green";
+            message.textContent = "เข้าสู่ระบบสำเร็จ";
+
+            setTimeout(function() {
+                window.location.href = "index.html";
+            }, 1500);
+
+        } else {
+            message.style.color = "red";
+            message.textContent =
+                "ชื่อผู้ใช้ รหัสผ่าน หรือประเภทผู้ใช้งานไม่ถูกต้อง";
+        }
+    });
+</script>
+<script src="district-search.js"></script>
+</body>
+</html>

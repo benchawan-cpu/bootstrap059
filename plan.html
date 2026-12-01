@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,intial-scale=1">
+  <title>หน้าแรก | เที่ยวบ้านเรา</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p class="site-name">เที่ยวบ้านเรา</p>
+    <nav aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="places.html">ที่เที่ยว</a></li>
+        <li><a href="food.html">อาหาร</a></li>
+        <li><a href="plan.html">วางแผนเที่ยว</a></li>
+        <li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+        <li><a href="login.html">เข้าสู่ระบบ</a></li>
+      </ul>
+<form class="d-flex search-box" role="search" id="districtSearch">
+    <input class="form-control me-2"
+           type="search"
+           id="districtInput"
+           list="districtList"
+           placeholder="ค้นหาอำเภอ..."
+           aria-label="ค้นหาอำเภอ">
+
+    <datalist id="districtList">
+        <option value="หัวหิน">
+        <option value="ปราณบุรี">
+        <option value="สามร้อยยอด">
+        <option value="กุยบุรี">
+        <option value="เมือง">
+        <option value="ทับสะแก">
+        <option value="บางสะพาน">
+        <option value="บางสะพานน้อย">
+    </datalist>
+
+    <button class="btn btn-outline-light" type="submit">
+        ค้นหา
+    </button>
+</form>
+    </nav>
+  </header>  
+  <main>
+    <h1 class="plan-title">แผนเที่ยวหนึ่งวัน</h1>
+
+    <p class="plan-subtitle">
+        ออกเดินทางไปสัมผัสเสน่ห์เมืองประจวบคีรีขันธ์
+    </p>
+
+    <div class="plan-layout">
+
+        <!-- แผนที่ท่องเที่ยว -->
+        <section class="card plan-map">
+            <h2>แผนที่แนะนำสถานที่ท่องเที่ยว</h2>
+
+            <img src="images/maptravel.jpg"
+                 alt="แผนที่สถานที่ท่องเที่ยวประจวบคีรีขันธ์">
+
+            <p class="map-credit">
+                ที่มา : ททท. สำนักงานประจวบคีรีขันธ์
+            </p>
+        </section>
+
+        <!-- แผนการท่องเที่ยว -->
+        <section class="card plan-detail">
+            <h2>ลำดับการเที่ยว</h2>
+
+            <div class="plan-time">
+                <h3> 01 | ช่วงเช้า</h3>
+                <p>เดินตลาดชุมชน</p>
+                <p>สัมผัสวิถีชีวิตและบรรยากาศยามเช้า</p>
+            </div>
+
+            <div class="plan-time">
+                <h3> 02 | ช่วงกลางวัน</h3>
+                <p>รับประทานอาหารพื้นถิ่น</p>
+                <p>ลิ้มลองอาหารอร่อยประจำจังหวัด</p>
+            </div>
+
+            <div class="plan-time">
+                <h3> 03 | ช่วงบ่าย</h3>
+                <p>ไปจุดชมวิวและแวะซื้อของฝาก</p>
+                <p>ถ่ายภาพเก็บความประทับใจ</p>
+            </div>
+
+            <a class="botton" href="travel.html">
+                ดูข้อมูลการเดินทาง
+            </a>
+        </section>
+
+    </div>
+  </main>
+  <footer>
+    <p>นางสาว เบญจวรรณ ใจเด็ด รหัสประจำตัว 672191000059 | ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+  </footer>
+<script src="district-search.js"></script>
+</body>
+</html>

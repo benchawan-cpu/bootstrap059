@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,intial-scale=1">
+  <title>หน้าแรก | เที่ยวบ้านเรา</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <p class="site-name">เที่ยวบ้านเรา</p>
+    <nav aria-label="เมนูหลัก">
+      <ul>
+        <li><a href="index.html">หน้าแรก</a></li>
+        <li><a href="places.html">ที่เที่ยว</a></li>
+        <li><a href="food.html">อาหาร</a></li>
+        <li><a href="plan.html">วางแผนเที่ยว</a></li>
+        <li><a href="travel.html">ข้อมูลการเดินทาง</a></li>
+        <li><a href="login.html">เข้าสู่ระบบ</a></li>
+      </ul>
+<form class="d-flex search-box" role="search" id="districtSearch">
+    <input class="form-control me-2"
+           type="search"
+           id="districtInput"
+           list="districtList"
+           placeholder="ค้นหาอำเภอ..."
+           aria-label="ค้นหาอำเภอ">
+
+    <datalist id="districtList">
+        <option value="หัวหิน">
+        <option value="ปราณบุรี">
+        <option value="สามร้อยยอด">
+        <option value="กุยบุรี">
+        <option value="เมือง">
+        <option value="ทับสะแก">
+        <option value="บางสะพาน">
+        <option value="บางสะพานน้อย">
+    </datalist>
+
+    <button class="btn btn-outline-light" type="submit">
+        ค้นหา
+    </button>
+</form>
+    </nav>
+  </header>
+
+<main class="travel-page">
+
+    <h1 class="travel-title">ข้อมูลการเดินทาง</h1>
+    <p class="travel-subtitle">
+        เตรียมตัวให้พร้อม ก่อนออกไปเที่ยวประจวบคีรีขันธ์
+    </p>
+
+    <!-- ภาพด้านบน -->
+    <img class="travel-banner"
+         src="images/aomanow.jpg"
+         alt="อ่าวมะนาว">
+
+    <!-- ก่อนออกเดินทาง -->
+    <section class="card travel-card">
+        <h2>ก่อนออกเดินทาง</h2>
+
+        <div class="travel-check">
+            📍 ค้นหาตำแหน่งสถานที่ท่องเที่ยว
+        </div>
+
+        <div class="travel-check">
+            🕒 ตรวจสอบเวลาเปิดและวันหยุด
+        </div>
+
+        <div class="travel-check">
+            🚗 ตรวจสอบจุดจอดรถและจุดลงรถโดยสาร
+        </div>
+
+        <div class="travel-check">
+            🌤️ ตรวจสอบสภาพอากาศก่อนเดินทาง
+        </div>
+    </section>
+
+    <!-- วิธีการเดินทาง -->
+    <h2>วิธีการเดินทาง</h2>
+
+    <div class="travel-transport">
+
+        <div class="transport-box">
+            <div class="transport-icon">🚗</div>
+            <h3>รถยนต์ส่วนตัว</h3>
+            <p>เดินทางผ่านถนนเพชรเกษม
+               เข้าสู่จังหวัดประจวบคีรีขันธ์</p>
+        </div>
+
+        <div class="transport-box">
+            <div class="transport-icon">🚆</div>
+            <h3>รถไฟ</h3>
+            <p>เดินทางโดยรถไฟสายใต้
+               ลงที่สถานีประจวบคีรีขันธ์</p>
+        </div>
+
+        <div class="transport-box">
+            <div class="transport-icon">🚌</div>
+            <h3>รถโดยสาร</h3>
+            <p>ตรวจสอบเส้นทางและรอบรถ
+               ก่อนออกเดินทาง</p>
+        </div>
+
+    </div>
+
+    <!-- ภาพสถานที่ท่องเที่ยว -->
+    <div class="travel-gallery">
+
+        <div>
+            <img src="images/Kaow.jpg"
+                 alt="เขาช่องกระจก">
+            <p>เขาช่องกระจก</p>
+        </div>
+
+        <div>
+            <img src="images/sapanpla.jpg"
+                 alt="สะพานสราญวิถี">
+            <p>สะพานสราญวิถี</p>
+        </div>
+
+    </div>
+
+    <!-- แหล่งข้อมูล -->
+    <section class="card travel-card">
+        <h2>แหล่งข้อมูลการเดินทาง</h2>
+
+        <div class="travel-source">
+            <div>
+                <b>📍 Google Maps</b>
+                <p>ค้นหาตำแหน่งและเส้นทางการเดินทาง</p>
+            </div>
+
+            <a class="botton"
+               href="https://maps.google.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                เว็บไซต์
+            </a>
+        </div>
+
+        <div class="travel-source">
+            <div>
+                <b>🌐 การท่องเที่ยวแห่งประเทศไทย</b>
+                <p>ข้อมูลสถานที่ท่องเที่ยวและกิจกรรม</p>
+            </div>
+
+            <a class="botton"
+               href="https://thai.tourismthailand.org/"
+               target="_blank"
+               rel="noopener noreferrer">
+                เว็บไซต์
+            </a>
+        </div>
+
+        <div class="travel-source">
+            <div>
+                <b>🚆 การรถไฟแห่งประเทศไทย</b>
+                <p>ตรวจสอบตารางการเดินรถไฟ</p>
+            </div>
+
+            <a class="botton"
+               href="https://www.railway.co.th/"
+               target="_blank"
+               rel="noopener noreferrer">
+                เว็บไซต์
+            </a>
+        </div>
+
+    </section>
+
+    <!-- ปุ่มกลับหน้าแรก -->
+    <div class="travel-back">
+        <a class="botton" href="index.html">
+            กลับไปหน้าแรก
+        </a>
+    </div>
+
+</main>
+  <footer>
+    <p>นางสาว เบญจวรรณ ใจเด็ด รหัสประจำตัว 672191000059 | ใบงานฝึกปฏิบัติวิชาการสร้างเว็บไซต์ทางธุรกิจ</p>
+  </footer>
+<script src="district-search.js"></script>
+</body>
+</html>
